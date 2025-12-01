@@ -1,0 +1,43 @@
+ID_Campanha;Nome_Campanha;ID_Canal;Objetivo;Inicio;Fim;Segmento_Alvo
+1000;Google - Campanha 1;C01;Conversão;2023-11-24;2024-01-21;PMEs
+1001;Google - Campanha 2;C01;Conversão;2023-05-06;2023-08-01;Jovens
+1002;Google - Campanha 3;C01;Conversão;2023-12-13;2024-05-30;Consumidor Geral
+1003;Google - Campanha 4;C01;Conversão;2023-01-17;2023-02-23;Profissionais
+1004;Google - Campanha 5;C01;Conversão;2023-09-16;2024-03-18;Profissionais
+1005;Google - Campanha 6;C01;Awareness;2024-01-02;2024-07-16;Consumidor Geral
+1006;Instagram - Campanha 1;C02;Conversão;2023-04-23;2023-09-14;Jovens
+1007;Instagram - Campanha 2;C02;Awareness;2024-01-24;2024-04-03;PMEs
+1008;Instagram - Campanha 3;C02;Conversão;2023-05-23;2023-07-31;PMEs
+1009;Instagram - Campanha 4;C02;Conversão;2023-02-22;2023-04-16;PMEs
+1010;Instagram - Campanha 5;C02;Conversão;2023-06-26;2023-12-27;Jovens
+1011;Instagram - Campanha 6;C02;Conversão;2024-01-09;2024-06-04;Consumidor Geral
+1012;Facebook - Campanha 1;C03;Conversão;2023-02-10;2023-07-31;Alta Renda
+1013;Facebook - Campanha 2;C03;Conversão;2023-07-05;2023-12-29;Jovens
+1014;Facebook - Campanha 3;C03;Conversão;2023-01-24;2023-08-11;PMEs
+1015;Facebook - Campanha 4;C03;Awareness;2023-02-10;2023-05-10;Consumidor Geral
+1016;Facebook - Campanha 5;C03;Awareness;2023-05-23;2023-10-16;PMEs
+1017;Facebook - Campanha 6;C03;Conversão;2023-03-25;2023-07-27;PMEs
+1018;LinkedIn - Campanha 1;C04;Conversão;2023-12-26;2024-07-08;Profissionais
+1019;LinkedIn - Campanha 2;C04;Conversão;2023-10-01;2024-01-01;Consumidor Geral
+1020;LinkedIn - Campanha 3;C04;Awareness;2023-05-19;2023-11-28;Profissionais
+1021;LinkedIn - Campanha 4;C04;Awareness;2023-12-17;2024-04-08;Jovens
+1022;LinkedIn - Campanha 5;C04;Awareness;2023-04-28;2023-06-05;Consumidor Geral
+1023;LinkedIn - Campanha 6;C04;Conversão;2023-05-18;2023-07-03;Alta Renda
+1024;TV - Campanha 1;C05;Conversão;2024-01-03;2024-04-22;Consumidor Geral
+1025;TV - Campanha 2;C05;Conversão;2023-07-22;2024-02-01;PMEs
+1026;TV - Campanha 3;C05;Awareness;2023-03-13;2023-06-14;Alta Renda
+1027;TV - Campanha 4;C05;Conversão;2023-05-15;2023-11-10;Alta Renda
+1028;TV - Campanha 5;C05;Conversão;2023-07-24;2023-11-23;Profissionais
+1029;TV - Campanha 6;C05;Conversão;2023-09-18;2024-02-21;Jovens
+1030;Influenciadores - Campanha 1;C06;Awareness;2023-02-26;2023-05-06;Consumidor Geral
+1031;Influenciadores - Campanha 2;C06;Conversão;2023-11-02;2023-12-18;Alta Renda
+1032;Influenciadores - Campanha 3;C06;Conversão;2023-08-28;2024-02-09;Alta Renda
+1033;Influenciadores - Campanha 4;C06;Awareness;2023-01-06;2023-03-06;Alta Renda
+1034;Influenciadores - Campanha 5;C06;Awareness;2024-01-20;2024-04-27;PMEs
+1035;Influenciadores - Campanha 6;C06;Conversão;2023-02-27;2023-06-12;Consumidor Geral
+1036;Radio - Campanha 1;C07;Awareness;2023-01-02;2023-04-09;Profissionais
+1037;Radio - Campanha 2;C07;Awareness;2023-09-17;2023-11-13;PMEs
+1038;Radio - Campanha 3;C07;Awareness;2023-11-24;2024-05-01;Profissionais
+1039;Radio - Campanha 4;C07;Conversão;2023-07-11;2023-09-20;Alta Renda
+1040;Radio - Campanha 5;C07;Conversão;2023-01-01;2023-07-03;Jovens
+1041;Radio - Campanha 6;C07;Awareness;2023-02-27;2023-06-29;PMEs

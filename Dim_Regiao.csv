@@ -1,0 +1,11 @@
+UF;Estado;Regiao;Peso_Vendas
+SP;São Paulo;Sudeste;0.33
+RJ;Rio de Janeiro;Sudeste;0.12
+MG;Minas Gerais;Sudeste;0.11
+BA;Bahia;Nordeste;0.08
+PE;Pernambuco;Nordeste;0.06
+RS;Rio Grande do Sul;Sul;0.09
+PR;Paraná;Sul;0.08
+SC;Santa Catarina;Sul;0.05
+CE;Ceará;Nordeste;0.05
+DF;Distrito Federal;Centro-Oeste;0.03

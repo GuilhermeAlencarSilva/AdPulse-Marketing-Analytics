@@ -1,0 +1,8 @@
+ID_Canal;Canal;Tipo;Custo_Medio_por_Click;Custo_Medio_por_Lead
+C01;Google;Digital;1.2;25
+C02;Instagram;Digital;0.8;20
+C03;Facebook;Digital;0.7;18
+C04;LinkedIn;Digital;1.8;60
+C05;TV;Offline;0.05;500
+C06;Influenciadores;Offline;0.4;40
+C07;Radio;Offline;0.03;700
